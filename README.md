@@ -1,1 +1,1 @@
-# Initial-Access-Network-Pivoting-Lateral-Movement
+# Lab-Initial-Access-Network-Pivoting-Lateral-Movement
